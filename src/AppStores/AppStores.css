@@ -1,0 +1,225 @@
+/* ===== Download My Apps Section ===== */
+.stores-section {
+  background: #0f172a;
+  padding: 40px 10% 70px;
+  color: #fff;
+}
+
+.stores-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.stores-section .section-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.stores-section .section-title span {
+  color: #8b5cf6;
+}
+
+.stores-section .section-subtitle {
+  font-size: 16px;
+  color: #cbd5e1;
+  margin-bottom: 40px;
+}
+
+.stores-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+/* ===== Card ===== */
+.store-card {
+  --accent: #8b5cf6;
+  --accent-soft: rgba(139, 92, 246, 0.14);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 30px;
+  background: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  color: #fff;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.store-card--apple {
+  --accent: #e2e8f0;
+  --accent-soft: rgba(226, 232, 240, 0.1);
+}
+
+.store-card--android {
+  --accent: #3ddc84; /* Android green */
+  --accent-soft: rgba(61, 220, 132, 0.12);
+}
+
+/* soft glow in the corner */
+.store-card::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft), transparent 70%);
+  pointer-events: none;
+}
+
+.store-card:hover,
+.store-card:focus-visible {
+  color: #fff;
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--accent-soft);
+}
+
+.store-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ===== Head ===== */
+.store-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.store-card__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  font-size: 28px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.store-card__tag {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding: 5px 12px;
+  border: 1px solid var(--accent-soft);
+  border-radius: 999px;
+}
+
+/* ===== Body ===== */
+.store-card__body {
+  flex: 1;
+}
+
+.store-card__eyebrow {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.store-card__name {
+  margin: 4px 0 10px;
+  font-size: 22px;
+  color: #fff;
+}
+
+.store-card__desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+/* ===== Store-style badge ===== */
+.store-card__badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  align-self: flex-start;
+  padding: 10px 18px;
+  background: #000;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  transition: border-color 0.3s ease;
+}
+
+.store-card:hover .store-card__badge {
+  border-color: var(--accent);
+}
+
+.store-card__badge-icon {
+  display: flex;
+  font-size: 26px;
+  color: #fff;
+}
+
+.store-card--android .store-card__badge-icon {
+  color: #3ddc84;
+}
+
+.store-card__badge-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.store-card__badge-text small {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #cbd5e1;
+}
+
+.store-card__badge-text strong {
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.store-card__arrow {
+  margin-left: 6px;
+  font-size: 14px;
+  color: #94a3b8;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.store-card:hover .store-card__arrow {
+  transform: translateX(4px);
+  color: var(--accent);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .stores-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stores-section {
+    padding: 40px 6% 60px;
+  }
+
+  .store-card {
+    padding: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .store-card,
+  .store-card__arrow {
+    transition: none;
+  }
+
+  .store-card:hover {
+    transform: none;
+  }
+}

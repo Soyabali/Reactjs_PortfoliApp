@@ -11,6 +11,7 @@ const Footer = () => {
     { name: "About", href: "#expertise" },
     { name: "Experience", href: "#experience" },
     { name: "Projects", href: "#projects" },
+    { name: "Download Apps", href: "#apps" },
     { name: "Contact", href: "#contact" }
   ];
 
