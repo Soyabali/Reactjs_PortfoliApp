@@ -1,4 +1,4 @@
-import srk from "../assets/srk.jpeg";
+import profileImg from "../assets/profile.jpg";
 import "./Hero.css";
 
 const Hero = () => {
@@ -15,7 +15,7 @@ const Hero = () => {
 
         {/* Right Decorative Card */}
         <div className="hero-image">
-          <img src={srk} alt="Soyab Ali" className="profile-img" />
+          <img src={profileImg} alt="Soyab Ali" className="profile-img" />
         </div>
 
       </div>
