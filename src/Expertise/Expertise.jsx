@@ -1,4 +1,4 @@
-import { FaCode, FaDatabase, FaGitAlt, FaLaptopCode, FaMobileAlt, FaPalette } from "react-icons/fa";
+import { FaCamera, FaCode, FaDatabase, FaGitAlt, FaLaptopCode, FaMobileAlt, FaPalette } from "react-icons/fa";
 import "./Expertise.css";
 
 function Expertise() {
@@ -12,10 +12,26 @@ function Expertise() {
 
         <div className="card-wrapper">
 
+          {/* Featured: Computer Vision */}
+          <div className="expertise-card expertise-card--featured">
+            <FaCamera className="icon" />
+            <div>
+              <h3>Computer Vision &amp; AI</h3>
+              <ul>
+                <li>ANPR – Automatic Number Plate Recognition</li>
+                <li>Object Detection &amp; Tracking</li>
+                <li>OCR &amp; Image Processing</li>
+                <li>Real-time Video Analytics</li>
+                <li>Python, OpenCV, YOLO</li>
+                <li>Camera &amp; CCTV Integration</li>
+              </ul>
+            </div>
+          </div>
+
           {/* Card 1 */}
           <div className="expertise-card">
             <FaCode className="icon" />
-            <h3>Software Development</h3>
+            <h3>Full Stack Development</h3>
             <ul>
               <li>OOP & Functional Programming</li>
               <li>Dart, JavaScript, TypeScript</li>

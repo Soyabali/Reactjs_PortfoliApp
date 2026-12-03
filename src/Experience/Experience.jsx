@@ -5,17 +5,19 @@ const Experience = () => {
     {
       id: 1,
       company: "Synergy Telematics Pvt Ltd",
-      position: "Flutter App Developer",
+      position: "Full Stack & Computer Vision Developer",
       duration: "2 Years",
       period: "2024 - Present",
-      description: "Developed and maintained cross-platform mobile applications using Flutter framework. Collaborated with product teams to deliver high-performance applications with seamless user experiences.",
+      description: "Building computer vision solutions such as ANPR, alongside full stack web and cross-platform mobile applications. Collaborated with product teams to deliver high-performance applications with seamless user experiences.",
       responsibilities: [
+        "Developed ANPR (Automatic Number Plate Recognition) for vehicle identification from live camera feeds",
+        "Built computer vision applications for object detection and real-time video analytics",
         "Built responsive Flutter applications for iOS and Android",
         "Optimized app performance and reduced load times by 40%",
         "Implemented Firebase integration for real-time data synchronization",
         "Conducted code reviews and mentored junior developers"
       ],
-      technologies: ["Flutter", "Dart", "Firebase", "REST API", "State Management"]
+      technologies: ["Python", "OpenCV", "YOLO", "Flutter", "Dart", "Firebase", "REST API", "State Management"]
     },
     {
       id: 2,

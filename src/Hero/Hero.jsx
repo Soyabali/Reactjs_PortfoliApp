@@ -9,7 +9,10 @@ const Hero = () => {
         {/* Left Content */}
         <div className="hero-text">
           <h1>Soyab Ali</h1>
-          <p>Software Engineer | Frontend & App Developer</p>
+          <p className="hero-role">Full Stack Developer | Computer Vision Engineer</p>
+          <p className="hero-tagline">
+            Building ANPR &amp; AI vision systems, web platforms and mobile apps.
+          </p>
           <button className="hero-btn">View My Work</button>
         </div>
 

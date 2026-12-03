@@ -46,6 +46,43 @@
   box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
 }
 
+/* Featured full-width card */
+.expertise-card--featured {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  border-color: rgba(139, 92, 246, 0.45);
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), #111827 60%);
+}
+
+.expertise-card--featured .icon {
+  flex-shrink: 0;
+  font-size: 48px;
+  margin: 4px 0 0;
+}
+
+.expertise-card--featured ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+}
+
+@media (max-width: 600px) {
+  .expertise-card--featured {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .expertise-card--featured .icon {
+    margin-bottom: 20px;
+  }
+
+  .expertise-card--featured ul {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Icon */
 .icon {
   font-size: 40px;

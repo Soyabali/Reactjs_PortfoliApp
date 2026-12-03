@@ -1,5 +1,15 @@
 export const projectsData = [
   {
+    id: 10,
+    name: "ANPR System",
+    category: "Computer Vision • Automatic Number Plate Recognition",
+    type: "computer-vision",
+    description: "Detects vehicles and reads number plates from live CCTV and camera feeds, with a dashboard for search, alerts and reports.",
+    features: ["Plate Detection", "OCR Recognition", "Live Camera Feeds", "Search & Reports"],
+    tech: "Python • OpenCV • YOLO • OCR • REST API",
+    status: "Live"
+  },
+  {
     id: 1,
     name: "HRMS Synergy",
     category: "Enterprise HR Management",

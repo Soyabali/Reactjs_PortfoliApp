@@ -16,6 +16,8 @@ const Footer = () => {
   ];
 
   const skills = [
+    "Computer Vision",
+    "Python",
     "Flutter",
     "React",
     "Node.js",
@@ -43,7 +45,7 @@ const Footer = () => {
               <span className="title-accent">Soyab</span> Ali
             </h3>
             <p className="footer-description">
-              Mobile app developer passionate about building high-quality applications using Flutter, React Native, and native Android technologies.
+              Full stack and computer vision developer building ANPR and AI vision systems, web platforms, and mobile apps with Flutter, React, and native Android.
             </p>
             <div className="footer-contact-quick">
               <a href="mailto:soyabali64@gmail.com" className="contact-item">
